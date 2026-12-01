@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "ZAR_JPY",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_ZARJPY_ZARJPY_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_ZARJPY_ZARJPY_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 694,
+  "first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 9.192,
+    "high": 9.194,
+    "low": 9.19,
+    "close": 9.193,
+    "volume": 7
+  },
+  "last_candle": {
+    "time": 1796142540,
+    "Time": "2026-12-01T16:29:00.000000000Z",
+    "open": 9.21,
+    "high": 9.21,
+    "low": 9.208,
+    "close": 9.208,
+    "volume": 6
+  },
+  "csv_file": "OANDA_ZARJPY_ZARJPY_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 694,
+  "csv_first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 9.192,
+    "high": 9.194,
+    "low": 9.19,
+    "close": 9.193,
+    "volume": 7
+  },
+  "csv_last_candle": {
+    "time": 1796142540,
+    "Time": "2026-12-01T16:29:00.000000000Z",
+    "open": 9.21,
+    "high": 9.21,
+    "low": 9.208,
+    "close": 9.208,
+    "volume": 6
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T16:30:21.000000000Z",
+  "generated_at": "2026-12-01T16:30:21.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T16:30:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
